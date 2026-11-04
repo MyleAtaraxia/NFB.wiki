@@ -2,6 +2,7 @@
 - [Project TOML](Project-TOML)
 - [Package TOML](Package-TOML)
 - [Dependencies](Dependencies)
+- [Package store](Package-Store)
 - [Build behaviour](Build-Behaviour)
 - [Caching](Caching)
 - [Secrets and private sources](Secrets)
